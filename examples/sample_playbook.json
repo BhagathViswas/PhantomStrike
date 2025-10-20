@@ -1,0 +1,4 @@
+{
+  "playbook": "sample",
+  "hosts": ["host1.local","host2.local"]
+}

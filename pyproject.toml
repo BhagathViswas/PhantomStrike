@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phantomstrike"
+version = "0.1.0"
+description = "PhantomStrike — Post-Exploitation Playbook Generator & Simulator (safe)"
+authors = [{name="Your Name", email="you@example.com"}]
+dependencies = [
+  "python-dotenv>=1.0",
+  "rich>=13.0",
+  "pydantic>=1.10"
+]
